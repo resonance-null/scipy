@@ -1,0 +1,10 @@
+base 8c185b7039c5841e08025261035fe88f2d907dc7
+binary dependencies scipy 1.18.1
+Page L 55/2 integer reference 1/36 tie-preserving 1/18 computed 0.1388888888888889
+SciPy Page integer-reference tails: 72 discrepancies / 169
+Page docs, reference 14845/20155392 computed 0.0018191161948127822
+patch bd3fc25bb9de1f403757d9376f851f5b4f5c35e5
+binary dependencies scipy 1.18.1
+Page L 55/2 integer reference 1/36 tie-preserving 1/18 computed 0.027777777777777776
+SciPy Page integer-reference tails: 0 discrepancies / 169
+Page docs, reference 14845/20155392 computed 0.0007365274761215259
