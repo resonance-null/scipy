@@ -9305,6 +9305,13 @@ class TestPageTrendTest:
         assert_equal(res.statistic, 257)
         assert_almost_equal(res.pvalue, 0.0023, decimal=4)
 
+    def test_exact_fractional_statistic(self):
+        # Only the pair of increasing permutations reaches 27.5 in the
+        # reference distribution on the 6**2 pairs of integer rank vectors.
+        res = stats.page_trend_test([[1, 1, 2], [1, 2, 3]], method="exact")
+        assert_equal(res.statistic, 27.5)
+        assert_allclose(res.pvalue, 1 / 36)
+
     def test_input_validation(self):
         # test data not a 2d array
         with assert_raises(ValueError, match="`data` must be a 2d array."):
